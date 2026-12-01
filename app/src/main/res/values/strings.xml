@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">١٠٠ دعاء</string>
+    <string name="channel_name">دعاء اليوم</string>
+    <string name="channel_desc">تذكير يومي بدعاء من الكتاب والسنة</string>
+</resources>

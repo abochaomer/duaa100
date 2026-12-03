@@ -17,11 +17,11 @@ One hundred supplications from the Quran and authentic Sunnah, from Sheikh Muham
 
 ## Screenshots | صور من التطبيق
 
-<img src="docs/screenshots/ar-1.webp" width="220" alt="">
-<img src="docs/screenshots/ar-2.webp" width="220" alt="">
-<img src="docs/screenshots/ar-3.webp" width="220" alt="">
-<img src="docs/screenshots/ar-4.webp" width="220" alt="">
-<img src="docs/screenshots/ar-5.webp" width="220" alt="">
+<img src="docs/screenshots/ar-1.webp" width="200" alt="">
+<img src="docs/screenshots/ar-2.webp" width="200" alt="">
+<img src="docs/screenshots/ar-3.webp" width="200" alt="">
+<img src="docs/screenshots/ar-4.webp" width="200" alt="">
+<img src="docs/screenshots/ar-5.webp" width="200" alt="">
 
 ---
 
